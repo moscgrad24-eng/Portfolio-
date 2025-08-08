@@ -1,0 +1,145 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: hsl(220, 30%, 5%);
+  --foreground: hsl(213, 31%, 91%);
+  --card: hsl(222, 25%, 10%);
+  --card-foreground: hsl(213, 31%, 91%);
+  --popover: hsl(220, 30%, 5%);
+  --popover-foreground: hsl(213, 31%, 91%);
+  --primary: hsl(240, 100%, 70%);
+  --primary-foreground: hsl(0, 0%, 100%);
+  --secondary: hsl(222, 25%, 10%);
+  --secondary-foreground: hsl(213, 31%, 91%);
+  --muted: hsl(220, 30%, 5%);
+  --muted-foreground: hsl(215, 13%, 60%);
+  --accent: hsl(222, 25%, 10%);
+  --accent-foreground: hsl(240, 100%, 70%);
+  --destructive: hsl(356, 90%, 54%);
+  --destructive-foreground: hsl(0, 0%, 100%);
+  --border: hsl(220, 25%, 15%);
+  --input: hsl(220, 25%, 15%);
+  --ring: hsl(240, 100%, 70%);
+  --chart-1: hsl(240, 100%, 70%);
+  --chart-2: hsl(260, 100%, 75%);
+  --chart-3: hsl(220, 100%, 80%);
+  --chart-4: hsl(200, 100%, 70%);
+  --chart-5: hsl(280, 100%, 70%);
+  --sidebar: hsl(222, 25%, 10%);
+  --sidebar-foreground: hsl(213, 31%, 91%);
+  --sidebar-primary: hsl(240, 100%, 70%);
+  --sidebar-primary-foreground: hsl(0, 0%, 100%);
+  --sidebar-accent: hsl(222, 25%, 10%);
+  --sidebar-accent-foreground: hsl(240, 100%, 70%);
+  --sidebar-border: hsl(220, 25%, 15%);
+  --sidebar-ring: hsl(240, 100%, 70%);
+  --font-sans: Inter, system-ui, sans-serif;
+  --font-serif: Georgia, serif;
+  --font-mono: Menlo, monospace;
+  --radius: 0.5rem;
+
+  /* Custom blue/violet theme colors */
+  --dark-bg: hsl(220, 30%, 5%);
+  --dark-card: hsl(222, 25%, 10%);
+  --dark-border: hsl(220, 25%, 15%);
+  --blue-primary: hsl(240, 100%, 70%);
+  --blue-light: hsl(240, 100%, 80%);
+  --violet-primary: hsl(260, 100%, 75%);
+  --violet-light: hsl(260, 100%, 85%);
+  --text-primary: hsl(213, 31%, 91%);
+  --text-secondary: hsl(215, 13%, 60%);
+}
+
+.dark {
+  --background: hsl(220, 30%, 5%);
+  --foreground: hsl(213, 31%, 91%);
+  --card: hsl(222, 25%, 10%);
+  --card-foreground: hsl(213, 31%, 91%);
+  --popover: hsl(220, 30%, 5%);
+  --popover-foreground: hsl(213, 31%, 91%);
+  --primary: hsl(240, 100%, 70%);
+  --primary-foreground: hsl(0, 0%, 100%);
+  --secondary: hsl(222, 25%, 10%);
+  --secondary-foreground: hsl(213, 31%, 91%);
+  --muted: hsl(220, 30%, 5%);
+  --muted-foreground: hsl(215, 13%, 60%);
+  --accent: hsl(222, 25%, 10%);
+  --accent-foreground: hsl(240, 100%, 70%);
+  --destructive: hsl(356, 90%, 54%);
+  --destructive-foreground: hsl(0, 0%, 100%);
+  --border: hsl(220, 25%, 15%);
+  --input: hsl(220, 25%, 15%);
+  --ring: hsl(240, 100%, 70%);
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply font-sans antialiased bg-background text-foreground;
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer components {
+  .dark-bg {
+    background-color: var(--dark-bg);
+  }
+  
+  .dark-card {
+    background-color: var(--dark-card);
+  }
+  
+  .dark-border {
+    border-color: var(--dark-border);
+  }
+  
+  .blue-primary {
+    color: var(--blue-primary);
+  }
+  
+  .bg-blue-primary {
+    background-color: var(--blue-primary);
+  }
+  
+  .blue-light {
+    color: var(--blue-light);
+  }
+  
+  .bg-blue-light {
+    background-color: var(--blue-light);
+  }
+  
+  .violet-primary {
+    color: var(--violet-primary);
+  }
+  
+  .bg-violet-primary {
+    background-color: var(--violet-primary);
+  }
+  
+  .violet-light {
+    color: var(--violet-light);
+  }
+  
+  .bg-violet-light {
+    background-color: var(--violet-light);
+  }
+  
+  .text-primary {
+    color: var(--text-primary);
+  }
+  
+  .text-secondary {
+    color: var(--text-secondary);
+  }
+}
